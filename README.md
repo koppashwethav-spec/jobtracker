@@ -1,8 +1,12 @@
+# Job Application Tracker 🚀
+
 A simple full-stack application to track your job applications.
 
-## Screenshot
+## 📸 Screenshot
 
 ![Job Tracker](job-tracker.png)
+
+*Dashboard showing job applications with company, role, status, and application date.*
 
 ## Description
 
@@ -53,11 +57,9 @@ git clone https://github.com/koppashwethav-spec/jobtracker.git
 cd jobtracker
 ```
 
-2. Configure MySQL in `application.properties`:
-```properties
-spring.datasource.url=jdbc:mysql://localhost:3306/jobtracker
-spring.datasource.username=root
-spring.datasource.password=your_password
+2. Create MySQL database:
+```bash
+CREATE DATABASE jobtracker;
 ```
 
 3. Run the application:
