@@ -4,7 +4,7 @@ A simple full-stack application to track your job applications.
 
 ## 📸 Screenshot
 
-![Job Tracker](job-tracker.png)
+![Job Tracker](screenshots/job-tracker.png)
 
 *Dashboard showing job applications with company, role, status, and application date.*
 
@@ -88,6 +88,8 @@ jobtracker/
 │   ├── index.html
 │   ├── style.css
 │   └── script.js
+├── screenshots/
+│   └── job-tracker.png
 └── README.md
 ```
 
